@@ -1,4 +1,4 @@
-# robot-sara
+# robot-Cyntia
 
 Repositori monorepo latihan Version Control & CI/CD untuk Robotika (Modul Week 8).
 
