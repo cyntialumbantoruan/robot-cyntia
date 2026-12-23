@@ -1,0 +1,17 @@
+# .gitignore — berkas yang TIDAK boleh masuk repositori
+# Hasil build ROS 2
+build/
+install/
+log/
+# Rekaman data besar
+*.bag
+*.db3
+# Rahasia & pengaturan lokal
+.env
+.vscode/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
